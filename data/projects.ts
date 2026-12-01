@@ -213,6 +213,7 @@ export const projects: Project[] = [
     techStack: ['Python', 'NumPy', 'SentenceTransformers', 'Streamlit', 'Groq / Hugging Face', 'Pytest'],
     links: [
       { type: 'github', url: 'https://github.com/Mohamedislam42/campusready-rag', label: 'GitHub Repository' },
+      { type: 'demo', url: 'https://campusready-rag.streamlit.app/', label: 'Live Demo' },
     ],
     featured: true,
   },
