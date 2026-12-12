@@ -120,7 +120,7 @@ export const projects: Project[] = [
     techStack: ['Python', 'PyTorch', 'HuggingFace Transformers', 'LoRA (PEFT)', 'Weights & Biases'],
     links: [
       { type: 'github', url: 'https://github.com/Mohamedislam42/efficient-sentiment-classification', label: 'GitHub Repository' },
-      { type: 'demo', url: 'https://sentiment-classification-demo.vercel.app', label: 'Live Demo' },
+      { type: 'demo', url: 'https://huggingface.co/spaces/Mohamedislam22/efficient-sentiment-classification', label: 'Live Demo' },
     ],
     featured: true,
   },
